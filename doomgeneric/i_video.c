@@ -202,10 +202,17 @@ void I_InitGraphics (void)
 	s_Fb.red.length = 8;
 	s_Fb.transp.length = 8;
 
+#ifdef JPG
+	s_Fb.blue.offset = 16;
+	s_Fb.green.offset = 8;
+	s_Fb.red.offset = 0;
+	s_Fb.transp.offset = 24;
+#else
 	s_Fb.blue.offset = 0;
 	s_Fb.green.offset = 8;
 	s_Fb.red.offset = 16;
 	s_Fb.transp.offset = 24;
+#endif
 	
 #endif  // CMAP256
 

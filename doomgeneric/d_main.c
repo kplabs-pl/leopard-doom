@@ -32,6 +32,7 @@
 
 #include "dstrings.h"
 #include "doomfeatures.h"
+#include "doomgeneric.h"
 #include "sounds.h"
 
 #include "d_iwad.h"
@@ -151,9 +152,6 @@ void D_ProcessEvents (void)
 	G_Responder (ev);
     }
 }
-
-
-
 
 //
 // D_Display

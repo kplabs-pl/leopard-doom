@@ -9,4 +9,7 @@
 Debug/
 Release/
 Build/
-doomgeneric
+doomgeneric/frames
+doomgeneric/stats*
+doomgeneric/doomgeneric
+doomgeneric/doomgeneric.map

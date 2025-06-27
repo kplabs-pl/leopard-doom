@@ -75,7 +75,7 @@
 //	P_inter.C
 //
 #define GOTARMOR	"Picked up the armor."
-#define GOTMEGA	"Picked up the MegaArmor!"
+#define GOTMEGA	"Gladki Ty Bulwo!"
 #define GOTHTHBONUS	"Picked up a health bonus."
 #define GOTARMBONUS	"Picked up an armor bonus."
 #define GOTSTIM	"Picked up a stimpack."
@@ -98,7 +98,7 @@
 #define GOTVISOR	"Light Amplification Visor"
 #define GOTMSPHERE	"MegaSphere!"
 
-#define GOTCLIP	"Picked up a clip."
+#define GOTCLIP	"Hello KP Labs! Its DOOM on Leopard in SPACE!"
 #define GOTCLIPBOX	"Picked up a box of bullets."
 #define GOTROCKET	"Picked up a rocket."
 #define GOTROCKBOX	"Picked up a box of rockets."
